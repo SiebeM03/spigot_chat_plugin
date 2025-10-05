@@ -1,0 +1,6 @@
+name: ChatPlugin
+main: me.siebe.chat.paper.PaperChatPlugin
+version: 1.0
+api-version: 1.21
+author: Woarey
+description: Chat system that supports cross-server chats using Velocity

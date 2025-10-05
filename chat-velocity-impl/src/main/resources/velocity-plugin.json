@@ -1,0 +1,10 @@
+{
+  "id": "chatplugin",
+  "name": "ChatPlugin",
+  "version": "1.0",
+  "description": "Chat system for Velocity networks",
+  "authors": [
+    "Woarey"
+  ],
+  "main": "me.siebe.chat.velocity.VelocityChatPlugin"
+}
